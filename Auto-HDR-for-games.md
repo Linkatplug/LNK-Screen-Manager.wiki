@@ -7,7 +7,7 @@ When a game that supports HDR starts, its screen switches to HDR automatically. 
    - your **Steam** libraries (all drives),
    - games from **Epic Games**, **GOG**, **Xbox / PC Game Pass**, **EA app**, **Ubisoft Connect**, **Battle.net**, **Amazon Games** and **Riot**,
    - games already **recognized by Windows** (Game Bar),
-   - games you **add yourself** (*Add a game* → choose the `.exe`).
+   - games you **add yourself** (*Add a game* → pick the game while it is running, or choose its `.exe`).
 2. **HDR info** for each game is read once from [PCGamingWiki](https://www.pcgamingwiki.com) — by Steam ID for Steam games, by exact title for the others (*native HDR*, *HDR (limited)*, *no HDR*, *HDR unknown*). Games with HDR are switched on by default.
 3. When a game's **window comes to the front**, LNK turns HDR on for the screen it is shown on.
 4. When the game **closes**, HDR is turned back off — only if LNK turned it on. If you had turned HDR on yourself, it is left alone.
