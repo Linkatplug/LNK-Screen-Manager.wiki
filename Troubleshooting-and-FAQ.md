@@ -3,6 +3,9 @@
 ## A screen did not come back / the layout is wrong
 Press **Win + P → Extend**: Windows turns every screen back on. Then use *Turn all on* in the app so it remembers the layout again.
 
+## HDR stays on after quitting a game
+Open `%APPDATA%\LNK Screen Manager\hdr-auto.log`: each game start, close and HDR change is logged there (e.g. "HDR already on at launch, left as is"). Since version 1.4.2, if the app was restarted during a game, it picks the game up again or turns HDR off when it starts.
+
 ## HDR does not turn on
 - The monitor must support HDR (a dash — in the HDR column means it does not).
 - The screen must be on.

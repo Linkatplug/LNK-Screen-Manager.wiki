@@ -3,6 +3,9 @@
 ## Ein Bildschirm ist nicht zurückgekommen / die Anordnung stimmt nicht
 Drücke **Win + P → Erweitern**: Windows schaltet alle Bildschirme wieder ein. Nutze danach *Alle einschalten* in der App, damit sie sich die Anordnung wieder merkt.
 
+## HDR bleibt nach dem Beenden eines Spiels an
+Öffne `%APPDATA%\LNK Screen Manager\hdr-auto.log`: Jeder Spielstart, jedes Beenden und jede HDR-Änderung wird dort protokolliert (z. B. „HDR war beim Start schon an, bleibt unverändert“). Seit Version 1.4.2 übernimmt die App nach einem Neustart während eines Spiels das Spiel wieder oder schaltet HDR beim Start aus.
+
 ## HDR lässt sich nicht einschalten
 - Der Monitor muss HDR unterstützen (ein Strich — in der HDR-Spalte bedeutet nein).
 - Der Bildschirm muss eingeschaltet sein.

@@ -3,6 +3,9 @@
 ## Un écran n'est pas revenu / la disposition est fausse
 Appuyez sur **Win + P → Étendre** : Windows rallume tous les écrans. Utilisez ensuite *Tout allumer* dans l'appli pour qu'elle mémorise de nouveau la disposition.
 
+## Le HDR reste après avoir quitté un jeu
+Ouvrez `%APPDATA%\LNK Screen Manager\hdr-auto.log` : chaque lancement, fermeture et changement de HDR y est noté (ex. « HDR déjà actif au lancement, laissé tel quel »). Depuis la version 1.4.2, si l'appli a été redémarrée pendant un jeu, elle reprend le jeu ou coupe le HDR à son démarrage.
+
 ## Le HDR ne s'active pas
 - Le moniteur doit gérer le HDR (un tiret — dans la colonne HDR signifie que non).
 - L'écran doit être allumé.

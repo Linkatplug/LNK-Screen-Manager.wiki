@@ -3,6 +3,9 @@
 ## Uno schermo non è tornato / la disposizione è sbagliata
 Premi **Win + P → Estendi**: Windows riaccende tutti gli schermi. Poi usa *Accendi tutti* nell'app perché memorizzi di nuovo la disposizione.
 
+## L'HDR resta attivo dopo aver chiuso un gioco
+Apri `%APPDATA%\LNK Screen Manager\hdr-auto.log`: ogni avvio, chiusura e cambio di HDR viene registrato (es. «HDR già attivo all'avvio, lasciato così»). Dalla versione 1.4.2, se l'app è stata riavviata durante un gioco, riprende il gioco o disattiva l'HDR all'avvio.
+
 ## L'HDR non si attiva
 - Il monitor deve supportare l'HDR (un trattino — nella colonna HDR significa di no).
 - Lo schermo deve essere acceso.
