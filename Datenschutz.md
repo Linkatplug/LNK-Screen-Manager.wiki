@@ -15,10 +15,10 @@ Sonst wird nur der Windows-Autostart-Eintrag (`HKCU\...\Run`) geschrieben, und n
 
 ## Netzwerk
 Die App stellt **nur eine Art** von Netzwerkanfrage, und nur wenn *Online-HDR-Infos* aktiv ist (Einstellungen → Spiele-HDR):
-- für jedes noch nicht abgefragte Steam-Spiel sendet sie die **öffentliche Steam-ID** an `pcgamingwiki.com` und liest das Feld „HDR“ der Spielseite;
+- für jedes noch nicht abgefragte Spiel sendet sie an `pcgamingwiki.com` die **öffentliche Steam-ID** (Steam-Spiele) oder den **Titel** (andere Shops) und liest das Feld „HDR“ der Spielseite;
 - jedes Spiel wird **nur einmal** abgefragt, das Ergebnis wird in `games.txt` gespeichert.
 
 Kein Konto, keine Statistiken, keine Telemetrie, keine Update-Prüfung. Schalte *Online-HDR-Infos* aus, und die App geht nie online.
 
 ## Spiele
-Die App liest, welche Programme installiert sind (Steam-/Epic-Manifeste, Windows-Liste bekannter Spiele) und welches Fenster im Vordergrund ist — nur um HDR umzuschalten. Sie liest nie den Speicher von Spielen und injiziert nichts.
+Die App liest, welche Programme installiert sind (Daten der Shops: Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net, Amazon, Riot; Windows-Liste bekannter Spiele) und welches Fenster im Vordergrund ist — nur um HDR umzuschalten. Sie liest nie den Speicher von Spielen und injiziert nichts.

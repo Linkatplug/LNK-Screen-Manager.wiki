@@ -19,7 +19,7 @@
 |---|---|
 | **HDR automático para jogos** | Veja [HDR automático para jogos](HDR-automatico-para-jogos). |
 | **Tela a mudar para HDR** | A tela do jogo, ou uma tela fixa. |
-| **Informações de HDR online** | Consulta cada jogo da Steam no PCGamingWiki (só o ID público da Steam é enviado, uma vez por jogo). Veja [Privacidade](Privacidade). |
+| **Informações de HDR online** | Consulta cada jogo no PCGamingWiki (só o ID público da Steam ou o título do jogo é enviado, uma vez por jogo). Veja [Privacidade](Privacidade). |
 
 ## Ações
 Ligar todas as telas, desativar o HDR em todas, abrir a pasta de dados.

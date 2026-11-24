@@ -5,10 +5,10 @@ Quand un jeu compatible HDR démarre, son écran passe en HDR automatiquement. Q
 ## Fonctionnement
 1. **Les jeux sont détectés** automatiquement :
    - vos bibliothèques **Steam** (tous les disques),
-   - les jeux **Epic Games**,
+   - les jeux **Epic Games**, **GOG**, **Xbox / PC Game Pass**, **EA app**, **Ubisoft Connect**, **Battle.net**, **Amazon Games** et **Riot**,
    - les jeux déjà **reconnus par Windows** (Game Bar),
    - les jeux **ajoutés à la main** (*Ajouter un jeu* → choisir le `.exe`).
-2. **L'info HDR** de chaque jeu Steam est lue une seule fois sur [PCGamingWiki](https://www.pcgamingwiki.com) (*HDR natif*, *HDR (limité)*, *pas de HDR*, *HDR inconnu*). Les jeux avec HDR sont activés par défaut.
+2. **L'info HDR** de chaque jeu est lue une seule fois sur [PCGamingWiki](https://www.pcgamingwiki.com) — par identifiant pour Steam, par titre exact pour les autres boutiques (*HDR natif*, *HDR (limité)*, *pas de HDR*, *HDR inconnu*). Les jeux avec HDR sont activés par défaut.
 3. Quand la **fenêtre du jeu passe au premier plan**, LNK active le HDR sur l'écran où elle s'affiche.
 4. Quand le jeu **se ferme**, le HDR est coupé — seulement si c'est LNK qui l'avait activé. Si vous l'aviez activé vous-même, il n'y touche pas.
 

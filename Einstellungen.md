@@ -19,7 +19,7 @@
 |---|---|
 | **Auto-HDR für Spiele** | Siehe [Auto-HDR für Spiele](Auto-HDR-fuer-Spiele). |
 | **Bildschirm für HDR** | Der Spielbildschirm oder ein fester Bildschirm. |
-| **Online-HDR-Infos** | Sucht jedes Steam-Spiel auf PCGamingWiki (nur die öffentliche Steam-ID wird gesendet, einmal pro Spiel). Siehe [Datenschutz](Datenschutz). |
+| **Online-HDR-Infos** | Sucht jedes Spiel auf PCGamingWiki (nur die öffentliche Steam-ID oder der Spieltitel wird gesendet, einmal pro Spiel). Siehe [Datenschutz](Datenschutz). |
 
 ## Aktionen
 Alle Bildschirme einschalten, HDR überall ausschalten, Datenordner öffnen.

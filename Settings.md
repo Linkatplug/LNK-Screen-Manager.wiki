@@ -19,7 +19,7 @@
 |---|---|
 | **Auto HDR for games** | See [Auto HDR for games](Auto-HDR-for-games). |
 | **Screen to switch to HDR** | The game's screen, or a fixed screen. |
-| **Online HDR info** | Looks up each Steam game on PCGamingWiki (only the public Steam ID is sent, once per game). See [Privacy](Privacy). |
+| **Online HDR info** | Looks up each game on PCGamingWiki (only the public Steam ID or the game title is sent, once per game). See [Privacy](Privacy). |
 
 ## Actions
 Turn all screens on, turn HDR off everywhere, open the data folder.

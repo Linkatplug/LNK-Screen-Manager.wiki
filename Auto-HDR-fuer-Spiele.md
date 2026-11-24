@@ -5,10 +5,10 @@ Startet ein Spiel mit HDR-Unterstützung, wechselt sein Bildschirm automatisch z
 ## So funktioniert es
 1. **Spiele werden automatisch erkannt**:
    - deine **Steam**-Bibliotheken (alle Laufwerke),
-   - **Epic Games**-Installationen,
+   - Spiele von **Epic Games**, **GOG**, **Xbox / PC Game Pass**, **EA app**, **Ubisoft Connect**, **Battle.net**, **Amazon Games** und **Riot**,
    - Spiele, die **Windows bereits kennt** (Game Bar),
    - **selbst hinzugefügte** Spiele (*Spiel hinzufügen* → `.exe` auswählen).
-2. Die **HDR-Info** jedes Steam-Spiels wird einmalig auf [PCGamingWiki](https://www.pcgamingwiki.com) gelesen (*natives HDR*, *HDR (eingeschränkt)*, *kein HDR*, *HDR unbekannt*). Spiele mit HDR sind standardmäßig aktiviert.
+2. Die **HDR-Info** jedes Spiels wird einmalig auf [PCGamingWiki](https://www.pcgamingwiki.com) gelesen — bei Steam über die ID, bei anderen Shops über den exakten Titel (*natives HDR*, *HDR (eingeschränkt)*, *kein HDR*, *HDR unbekannt*). Spiele mit HDR sind standardmäßig aktiviert.
 3. Kommt das **Spielfenster in den Vordergrund**, schaltet LNK HDR auf dem Bildschirm ein, auf dem es angezeigt wird.
 4. Wird das Spiel **beendet**, wird HDR wieder ausgeschaltet — nur wenn LNK es eingeschaltet hatte. Hattest du HDR selbst eingeschaltet, bleibt es unverändert.
 

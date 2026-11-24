@@ -15,10 +15,10 @@ L'unica altra cosa scritta è la voce di avvio di Windows (`HKCU\...\Run`), e so
 
 ## Rete
 L'app fa **un solo tipo** di richiesta di rete, e solo se *Info HDR online* è attivo (Impostazioni → HDR dei giochi):
-- per ogni gioco Steam non ancora consultato, invia l'**ID pubblico di Steam** del gioco a `pcgamingwiki.com` e legge il campo «HDR» della sua pagina;
+- per ogni gioco non ancora consultato, invia a `pcgamingwiki.com` l'**ID pubblico di Steam** (giochi Steam) o il **titolo** (altri negozi), e legge il campo «HDR» della sua pagina;
 - ogni gioco viene consultato **una sola volta**, il risultato viene salvato in `games.txt`.
 
 Nessun account, nessuna statistica, nessuna telemetria, nessun controllo degli aggiornamenti. Disattiva *Info HDR online* e l'app non si collega mai a Internet.
 
 ## Giochi
-L'app legge quali programmi sono installati (manifest di Steam / Epic, elenco dei giochi noti a Windows) e quale finestra è in primo piano, solo per cambiare l'HDR. Non legge mai la memoria dei giochi e non vi inietta nulla.
+L'app legge quali programmi sono installati (dati dei negozi: Steam, Epic, GOG, Xbox, EA, Ubisoft, Battle.net, Amazon, Riot; elenco dei giochi noti a Windows) e quale finestra è in primo piano, solo per cambiare l'HDR. Non legge mai la memoria dei giochi e non vi inietta nulla.
