@@ -22,7 +22,7 @@
 | **Infos HDR en ligne** | Cherche chaque jeu sur PCGamingWiki (seul l'identifiant Steam public ou le titre du jeu est envoyé, une fois par jeu). Voir [Vie privée](Vie-privee). |
 
 ## Actions
-Allumer tous les écrans, couper le HDR partout, ouvrir le dossier des données.
+Allumer tous les écrans, couper le HDR partout. **Dossier des données → Gérer** : ouvrir le dossier des données, le déplacer ailleurs ou le remettre à son emplacement par défaut (voir [Vie privée](Vie-privee)).
 
 ## Raccourcis clavier (fenêtre principale)
 - **Ctrl+1** Écrans · **Ctrl+2** Jeux · **Ctrl+3** Réglages

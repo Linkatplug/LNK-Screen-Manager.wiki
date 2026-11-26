@@ -31,4 +31,4 @@ Du kannst sie auch [selbst kompilieren](Kompilieren-und-mitwirken).
 ## Deinstallieren
 1. Rechtsklick auf das Symbol neben der Uhr → **Beenden**.
 2. Falls aktiv, zuerst *Mit Windows starten* ausschalten (oder „LNK Screen Manager“ unter Task-Manager → Autostart-Apps deaktivieren).
-3. Die EXE löschen, und den Ordner `%APPDATA%\LNK Screen Manager`, um Profile und Einstellungen zu entfernen.
+3. Die EXE löschen, und, um Profile und Einstellungen zu entfernen, den Datenordner (`%APPDATA%\LNK Screen Manager` oder den in den Einstellungen gewählten) sowie den Registrierungsschlüssel `HKCU\Software\LNK Screen Manager`, falls vorhanden.

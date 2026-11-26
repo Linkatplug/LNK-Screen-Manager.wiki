@@ -22,7 +22,7 @@
 | **Online-HDR-Infos** | Sucht jedes Spiel auf PCGamingWiki (nur die öffentliche Steam-ID oder der Spieltitel wird gesendet, einmal pro Spiel). Siehe [Datenschutz](Datenschutz). |
 
 ## Aktionen
-Alle Bildschirme einschalten, HDR überall ausschalten, Datenordner öffnen.
+Alle Bildschirme einschalten, HDR überall ausschalten. **Datenordner → Verwalten**: Datenordner öffnen, an einen anderen Ort verschieben oder an den Standardort zurücklegen (siehe [Datenschutz](Datenschutz)).
 
 ## Tastenkürzel (Hauptfenster)
 - **Strg+1** Bildschirme · **Strg+2** Spiele · **Strg+3** Einstellungen

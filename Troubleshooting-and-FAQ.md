@@ -4,7 +4,7 @@
 Press **Win + P → Extend**: Windows turns every screen back on. Then use *Turn all on* in the app so it remembers the layout again.
 
 ## HDR stays on after quitting a game
-Open `%APPDATA%\LNK Screen Manager\hdr-auto.log`: each game start, close and HDR change is logged there (e.g. "HDR already on at launch, left as is"). Since version 1.4.2, if the app was restarted during a game, it picks the game up again or turns HDR off when it starts.
+Open `hdr-auto.log` in the data folder (*Settings → Data folder → Manage → Open folder*; by default `%APPDATA%\LNK Screen Manager`): each game start, close and HDR change is logged there (e.g. "HDR already on at launch, left as is"). Since version 1.4.2, if the app was restarted during a game, it picks the game up again or turns HDR off when it starts.
 
 ## HDR does not turn on
 - The monitor must support HDR (a dash — in the HDR column means it does not).
@@ -28,7 +28,7 @@ The exe is not code-signed. See [Getting started](Getting-started). You can veri
 Check [Settings](Settings) → *Start with Windows*, and Task Manager → *Startup apps* → “LNK Screen Manager” must be enabled. If you moved the exe, open it once: the startup path is updated automatically.
 
 ## Reset everything
-Quit the app (right-click the clock icon → Quit), then delete `%APPDATA%\LNK Screen Manager`.
+Quit the app (right-click the clock icon → Quit), then delete the data folder (`%APPDATA%\LNK Screen Manager`, or the one chosen in Settings) and the registry key `HKCU\Software\LNK Screen Manager` if it exists.
 
 ## FAQ
 **Is it safe with anti-cheat?** Yes. It never touches game processes; it only changes the Windows display setting, exactly like the Settings app.

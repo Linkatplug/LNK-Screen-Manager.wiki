@@ -22,7 +22,7 @@
 | **Online HDR info** | Looks up each game on PCGamingWiki (only the public Steam ID or the game title is sent, once per game). See [Privacy](Privacy). |
 
 ## Actions
-Turn all screens on, turn HDR off everywhere, open the data folder.
+Turn all screens on, turn HDR off everywhere. **Data folder → Manage**: open the data folder, move it somewhere else, or put it back in its default location (see [Privacy](Privacy)).
 
 ## Keyboard shortcuts (main window)
 - **Ctrl+1** Screens · **Ctrl+2** Games · **Ctrl+3** Settings

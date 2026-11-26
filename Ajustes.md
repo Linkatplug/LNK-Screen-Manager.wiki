@@ -22,7 +22,7 @@
 | **Información HDR en línea** | Busca cada juego en PCGamingWiki (solo se envía el ID público de Steam o el título del juego, una vez por juego). Ver [Privacidad](Privacidad). |
 
 ## Acciones
-Encender todas las pantallas, desactivar el HDR en todas, abrir la carpeta de datos.
+Encender todas las pantallas, desactivar el HDR en todas. **Carpeta de datos → Gestionar**: abrir la carpeta de datos, moverla a otro lugar o devolverla a su ubicación predeterminada (ver [Privacidad](Privacidad)).
 
 ## Atajos de teclado (ventana principal)
 - **Ctrl+1** Pantallas · **Ctrl+2** Juegos · **Ctrl+3** Ajustes

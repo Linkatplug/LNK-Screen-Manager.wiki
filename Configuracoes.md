@@ -22,7 +22,7 @@
 | **Informações de HDR online** | Consulta cada jogo no PCGamingWiki (só o ID público da Steam ou o título do jogo é enviado, uma vez por jogo). Veja [Privacidade](Privacidade). |
 
 ## Ações
-Ligar todas as telas, desativar o HDR em todas, abrir a pasta de dados.
+Ligar todas as telas, desativar o HDR em todas. **Pasta de dados → Gerenciar**: abrir a pasta de dados, movê-la para outro lugar ou devolvê-la ao local padrão (veja [Privacidade](Privacidade)).
 
 ## Atalhos de teclado (janela principal)
 - **Ctrl+1** Telas · **Ctrl+2** Jogos · **Ctrl+3** Configurações

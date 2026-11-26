@@ -4,7 +4,7 @@
 Premi **Win + P → Estendi**: Windows riaccende tutti gli schermi. Poi usa *Accendi tutti* nell'app perché memorizzi di nuovo la disposizione.
 
 ## L'HDR resta attivo dopo aver chiuso un gioco
-Apri `%APPDATA%\LNK Screen Manager\hdr-auto.log`: ogni avvio, chiusura e cambio di HDR viene registrato (es. «HDR già attivo all'avvio, lasciato così»). Dalla versione 1.4.2, se l'app è stata riavviata durante un gioco, riprende il gioco o disattiva l'HDR all'avvio.
+Apri hdr-auto.log nella cartella dei dati (*Impostazioni → Cartella dei dati → Gestisci → Apri la cartella*; per impostazione predefinita %APPDATA%\LNK Screen Manager): ogni avvio, chiusura e cambio di HDR viene registrato (es. «HDR già attivo all'avvio, lasciato così»). Dalla versione 1.4.2, se l'app è stata riavviata durante un gioco, riprende il gioco o disattiva l'HDR all'avvio.
 
 ## L'HDR non si attiva
 - Il monitor deve supportare l'HDR (un trattino — nella colonna HDR significa di no).
@@ -28,7 +28,7 @@ L'exe non è firmato. Vedi [Per iniziare](Per-iniziare). Puoi verificare l'hash 
 Controlla [Impostazioni](Impostazioni) → *Avvia con Windows*, e in Gestione attività → *App di avvio* «LNK Screen Manager» deve essere abilitato. Se hai spostato l'exe, aprilo una volta: il percorso di avvio si aggiorna da solo.
 
 ## Ripristinare tutto
-Chiudi l'app (clic destro sull'icona accanto all'orologio → Esci), poi elimina `%APPDATA%\LNK Screen Manager`.
+Chiudi l'app (clic destro sull'icona accanto all'orologio → Esci), poi elimina la cartella dei dati (%APPDATA%\LNK Screen Manager, o quella scelta nelle Impostazioni) e la chiave di registro HKCU\Software\LNK Screen Manager se esiste.
 
 ## FAQ
 **È sicuro con gli anti-cheat?** Sì. L'app non tocca mai i processi dei giochi; cambia solo l'impostazione dello schermo di Windows, esattamente come l'app Impostazioni.

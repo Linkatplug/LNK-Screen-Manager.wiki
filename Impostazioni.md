@@ -22,7 +22,7 @@
 | **Info HDR online** | Cerca ogni gioco su PCGamingWiki (viene inviato solo l'ID pubblico di Steam o il titolo del gioco, una volta per gioco). Vedi [Riservatezza](Riservatezza). |
 
 ## Azioni
-Accendi tutti gli schermi, disattiva l'HDR ovunque, apri la cartella dei dati.
+Accendi tutti gli schermi, disattiva l'HDR ovunque. **Cartella dei dati → Gestisci**: apri la cartella dei dati, spostala altrove o riportala nella posizione predefinita (vedi [Riservatezza](Riservatezza)).
 
 ## Scorciatoie da tastiera (finestra principale)
 - **Ctrl+1** Schermi · **Ctrl+2** Giochi · **Ctrl+3** Impostazioni

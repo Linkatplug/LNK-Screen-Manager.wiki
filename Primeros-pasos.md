@@ -31,4 +31,4 @@ También puedes [compilarlo tú mismo](Compilar-y-contribuir).
 ## Desinstalar
 1. Clic derecho en el icono junto al reloj → **Salir**.
 2. Si está activo, desactiva antes *Iniciar con Windows* (o quita «LNK Screen Manager» en Administrador de tareas → Aplicaciones de arranque).
-3. Borra el exe, y la carpeta `%APPDATA%\LNK Screen Manager` para eliminar tus perfiles y ajustes.
+3. Borra el exe, y, para eliminar tus perfiles y ajustes, la carpeta de datos (`%APPDATA%\LNK Screen Manager`, o la elegida en Ajustes) y la clave de registro `HKCU\Software\LNK Screen Manager` si existe.

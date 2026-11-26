@@ -1,17 +1,30 @@
 # Datenschutz
 
 ## Was gespeichert wird, und wo
-Alles bleibt auf deinem PC, in `%APPDATA%\LNK Screen Manager`:
+Alles bleibt auf deinem PC. Standardmäßig ist der Datenordner `%APPDATA%\LNK Screen Manager` (also `C:\Users\<du>\AppData\Roaming\LNK Screen Manager`):
 
 | Datei | Inhalt |
 |---|---|
+| `settings.ini` | App-Einstellungen |
 | `profiles.txt` | Deine Profile (welche Bildschirme an, welche mit HDR) |
 | `names.txt` | Eigene Bildschirmnamen |
 | `layout.txt` | Gespeicherte Position, Auflösung und Bildwiederholrate jedes Bildschirms |
 | `games.txt` | Deine Auswahl pro Spiel und die zwischengespeicherten HDR-Infos |
-| `settings.ini` | App-Einstellungen |
+| `hdr-auto.log` | Auto-HDR-Protokoll: erkannte Spiele, HDR an / aus, Suche nach HDR-Infos |
+| `hdr-sessions.txt` | Laufende Spiele (vorübergehend, damit HDR auch nach einem Neustart wieder ausgeht) |
 
-Sonst wird nur der Windows-Autostart-Eintrag (`HKCU\...\Run`) geschrieben, und nur wenn *Mit Windows starten* aktiv ist.
+### Speicherort ändern
+*Einstellungen → Aktionen → Datenordner → Verwalten*:
+- **Ordner öffnen** öffnet den aktuellen Datenordner.
+- **Speicherort ändern…** verschiebt alle Dateien in den gewählten Ordner (dort wird ein Unterordner `LNK Screen Manager` angelegt, außer der Ordner heißt schon so). Die Dateien werden kopiert, geprüft und dann aus dem alten Ordner entfernt.
+- **Zurück zum Standardort** verschiebt sie wieder nach `%APPDATA%\LNK Screen Manager`.
+
+Ist der gewählte Ordner nicht verfügbar (Laufwerk getrennt), nutzt die App so lange den Standardort.
+
+### Registrierung
+Die App schreibt nur zwei Werte in die Registrierung, beide in deinem Benutzerkonto (`HKCU`):
+- `HKCU\Software\LNK Screen Manager` → `DataFolder`: der gewählte Datenordner, nur wenn du ihn geändert hast;
+- den Windows-Autostart-Eintrag `HKCU\...\Run`, nur wenn *Mit Windows starten* aktiv ist.
 
 ## Netzwerk
 Die App stellt **nur eine Art** von Netzwerkanfrage, und nur wenn *Online-HDR-Infos* aktiv ist (Einstellungen → Spiele-HDR):

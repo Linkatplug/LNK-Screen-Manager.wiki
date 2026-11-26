@@ -31,4 +31,4 @@ Vous pouvez aussi [le compiler vous-même](Compiler-et-contribuer) à partir du 
 ## Désinstaller
 1. Clic droit sur l'icône près de l'heure → **Quitter**.
 2. Si l'option est active, désactivez d'abord *Lancer avec Windows* (ou retirez « LNK Screen Manager » dans Gestionnaire des tâches → Applications de démarrage).
-3. Supprimez l'exe, et le dossier `%APPDATA%\LNK Screen Manager` pour effacer vos profils et réglages.
+3. Supprimez l'exe, et, pour effacer vos profils et réglages, le dossier des données (`%APPDATA%\LNK Screen Manager`, ou celui choisi dans Réglages) ainsi que la clé de registre `HKCU\Software\LNK Screen Manager` si elle existe.
